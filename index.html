@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ActiCheck</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="header">
+    <h2>ActivityCheck</h2>
+    <span class="plus" onclick="openAdd()">+</span>
+</div>
+
+<div id="activityList" class="list"></div>
+
+<!-- Add Activity Modal -->
+<div id="modal" class="modal">
+    <div class="modal-content">
+        <h3>Add Activity</h3>
+        <input type="text" id="aName" placeholder="Activity Name">
+        <textarea id="aDesc" placeholder="Activity Description"></textarea>
+        <button onclick="addActivity()">Add</button>
+        <button onclick="closeAdd()">Cancel</button>
+    </div>
+</div>
+
+<!-- Activity Details -->
+<div id="details" class="details">
+    <h3 id="dName"></h3>
+    <p id="dDesc"></p>
+    <div id="checklist"></div>
+    <button onclick="goBack()">⬅ Back</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
